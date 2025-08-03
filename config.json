@@ -1,0 +1,11 @@
+{
+  "database": {
+    "host": "localhost",
+    "port": 6024,
+    "database": "langchain",
+    "user": "langchain",
+    "password": "langchain",
+    "min_pool_size": 1,
+    "max_pool_size": 10
+  }
+}
